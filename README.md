@@ -87,6 +87,7 @@ The input layer. Everything below this section produces content; this section de
 - [Kit](https://kit.com) - Email marketing for creators with automations and a creator network.
 - [Mailchimp](https://mailchimp.com) - Established email platform with templates, audiences and automations.
 - [Buttondown](https://buttondown.com) - Minimal newsletter tool with Markdown and an API.
+- [Elma](https://elma.sh) - Sends newsletters, campaigns and transactional email from one contact list and sending domain, with an API and a free tier.
 
 ## Publishing Platforms
 
