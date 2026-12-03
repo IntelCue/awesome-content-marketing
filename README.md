@@ -124,6 +124,7 @@ The input layer. Everything below this section produces content; this section de
 - [Fathom](https://usefathom.com) - Simple, privacy-first analytics.
 - [Matomo](https://matomo.org) - Open-source analytics you can self-host.
 - [PostHog](https://posthog.com) - Product analytics, session replay and feature flags, open source.
+- [Fenn.sh](https://fenn.sh) - Tracks how often a brand is mentioned and cited in ChatGPT, Claude, Gemini, Perplexity and Grok answers for a set of prompts, with the cited URLs per answer.
 
 ## Communities
 
