@@ -87,6 +87,8 @@ The input layer. Everything below this section produces content; this section de
 - [Kit](https://kit.com) - Email marketing for creators with automations and a creator network.
 - [Mailchimp](https://mailchimp.com) - Established email platform with templates, audiences and automations.
 - [Buttondown](https://buttondown.com) - Minimal newsletter tool with Markdown and an API.
+- [FairValid](https://fairvalid.com) - Checks supplied newsletter email lists before distribution, keeping valid, invalid, unknown and catch-all outcomes explicit.
+
 
 ## Publishing Platforms
 
