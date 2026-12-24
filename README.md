@@ -108,6 +108,7 @@ The input layer. Everything below this section produces content; this section de
 - [AuthoredUp](https://authoredup.com) - LinkedIn post preview, formatting and analytics.
 - [Typefully](https://typefully.com) - Writing, scheduling and analytics for X and LinkedIn.
 - [Hypefury](https://hypefury.com) - Scheduling and growth tooling for X.
+- [Sofia](https://www.sofia-post.com/en/ai-agents) - Schedule social posts with images from a shared library and compare engagement through an MCP client.
 
 ## Planning and Operations
 
