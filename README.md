@@ -108,6 +108,7 @@ The input layer. Everything below this section produces content; this section de
 - [AuthoredUp](https://authoredup.com) - LinkedIn post preview, formatting and analytics.
 - [Typefully](https://typefully.com) - Writing, scheduling and analytics for X and LinkedIn.
 - [Hypefury](https://hypefury.com) - Scheduling and growth tooling for X.
+- [Quuu Promote](https://quuupromote.co/) - Offers reviewed articles and videos to Quuu users with matching topics, who share them on X, LinkedIn, Facebook and Bluesky. Paid.
 
 ## Planning and Operations
 
